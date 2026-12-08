@@ -333,3 +333,33 @@ p { margin: 0 0 1em; }
   html { scroll-behavior: auto; }
   .btn, .tier { transition: none; }
 }
+/* Mobile/tablet only: headline → form → sub-heading → badges */
+@media (max-width: 959px) {
+  .hero__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .hero__copy {
+    display: contents;
+  }
+  .hero__copy h1 {
+    order: 0;
+  }
+  #form {
+    order: 1;
+    margin: 4px 0 24px;
+  }
+  .hero__sub {
+    order: 2;
+  }
+  .hero__ticks,
+  .badges {
+    order: 3;
+  }
+  #form,
+  #form.form-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
