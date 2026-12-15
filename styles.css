@@ -323,7 +323,7 @@ p { margin: 0 0 1em; }
   .features { grid-template-columns: repeat(4, 1fr); }
   .split { grid-template-columns: 1fr 1fr; gap: 56px; }
   .steps { grid-template-columns: repeat(3, 1fr); }
-  .tiers { grid-template-columns: repeat(4, 1fr); }
+  .tiers { grid-template-columns: repeat(3, 1fr); }
   .tier__price { font-size: 1.4rem; }
   .options { grid-template-columns: repeat(4, 1fr); }
   .page-head { padding: 64px 0 72px; }
